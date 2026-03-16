@@ -17,12 +17,15 @@ This project showcases how modern Salesforce AI technologies can be combined to 
 
 Project demonstration video:
 
-LinkedIn Demo  
+
 Agent Working Demo:
 https://www.linkedin.com/feed/update/urn:li:activity:7438463931314221056/
 
 Prediction Demonstration :
 https://www.linkedin.com/feed/update/urn:li:activity:7438467862811279360/
+
+Google Doc:
+https://docs.google.com/document/d/1rvadoD2r3VIOuRMbc1h1e18EQFp4Z7I-sNJYIQaTrEc/edit?usp=sharing
 
 ---
 
